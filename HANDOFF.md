@@ -3,6 +3,7 @@
 - **建立日期**: 2026-12-17
 - **模板来源**: https://github.com/yhyu13/YuHang-OpenLLMWiki （GitHub template）
 - **本地路径**: C:/Git-repo-my/个人成长/YuHang-Duolingo-AI-OpenLLMWiki
+- **GitHub**: https://github.com/yhyu13/YuHang-Duolingo-AI-OpenLLMWiki
 - **目标**: 为 PBL 对标 Duolingo 建立持续演进的 Duolingo AI 工程实践知识库；首期来源为 Angel Ortmann Lee 的 AI Engineer 演讲《Build AI Systems for Discernment, Not Approval》及其论文。
 
 ## 本轮已交付
