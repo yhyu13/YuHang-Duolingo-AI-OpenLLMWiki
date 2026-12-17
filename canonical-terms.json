@@ -125,6 +125,16 @@
         "多邻国 AI 失效"
       ],
       "category": "problem"
+    },
+    {
+      "canonical": "duolingo-ai-first-transformation",
+      "display": "多邻国 AI 优先转型 (Duolingo AI-First Transformation)",
+      "aliases": [
+        "AI First",
+        "AI 优先战略",
+        "Duolingo AI Transformation"
+      ],
+      "category": "pattern"
     }
   ]
 }

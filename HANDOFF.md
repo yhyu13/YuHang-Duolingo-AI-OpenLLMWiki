@@ -14,7 +14,7 @@
    - raw/videos/2026-07-08-discernment-not-approval-official-notes.md（AI Engineer 官方页面笔记与幻灯片摘要）
    - raw/papers/2025-when-machines-mislead.md（主论文摘要与关键结果/局限）
    - raw/papers/2025-keystroke-analysis.md（配套论文摘要）
-3. 蒸馏 13 张实体卡、4 张综合卡、12 张结论卡；每张结论带 falsification_condition、strongest_dissent 与可追溯 raw/ 行号证据。
+3. 蒸馏 14 张实体卡、4 张综合卡、14 张结论卡；每张结论带 falsification_condition、strongest_dissent 与可追溯 raw/ 行号证据。
 4. 生成 reports/discernment-not-approval-brief.md 与 reports/duolingo-ceo-ai-interview-brief.md 作为可读的中文要点简报。
 5. 运行 node bin/wiki-lint.mjs 通过契约校验。
 
@@ -32,6 +32,12 @@
 - 国际象棋课程：两名非工程师（但有一定技术知识）用 AI 约 6 个月做出课程与原型，CEO 称访谈时 700 万 DAU 学棋；最终版有工程师参与。
 - 诚实口径：AI 提效是局部的、非公司级 10 倍；AI 编码失败路径难 debug；批量生成故事约 30/100 可用；AI 对既有代码库不如新代码库。
 - 其他：多邻国称从未裁员；股价跌 82% 与主动转向“抓用户而非短期变现”有关；语言学习需求被 CEO 认为不会因 AI 翻译消失（但这是有商业立场的观点）。
+
+## 第三来源：AI 转型案例（第三方解说）
+
+- B 站 https://www.bilibili.com/video/BV1E8oGB6EBU （短链 https://b23.tv/svN2IKs）；UP 主 hooooooolyGod，2026-04-24，7:15；raw/videos/2026-04-24-duolingo-ai-transformation-case.md。
+- 要点：2023 起引入 GPT-4 / Max；双引擎 GPT-4 + BirdBrain；Roleplay / Explain My Answer / Video Call with Lily；内容生产改为 AI 草稿 + 算法筛选 + 人类审核；岗位转向 AI 协调与质量审核；2025-04 AI 优先全员信后出现用户反弹。
+- 注意：第三方解说、播放量低，数字（148 门课程、4050 万 DAU、7.48 亿营收、236 亿美元估值等）未在本仓库对照官方财报核实；与 CEO 访谈“从未裁员”（全职员工）口径需区分承包商调整。
 
 ## 待办 / 下一步
 
