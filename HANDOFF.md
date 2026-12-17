@@ -45,6 +45,20 @@
 - 要点：全球约 12 亿人学新语言且在增长；机器翻译已很好但移居/做生意仍不够用；计算机下棋更强但下棋人更多；多邻国从创立起用 AI 做个性化练习，并用 AI 做多轮对话练习，目标是接近一对一真人导师；正扩展到数学、音乐等科目。
 - 注意：英文原声、CGTN 新闻报道；本地 whisper 英文转写。
 
+## 第五来源：Duolingo 官方博客与 Personal Agent 检索（2026-12-17）
+
+- 官方博客（全部抓正文存 raw/documents/）：
+  - 2020-09-03 “Hi, it’s Duo”: Meet the AI behind the meme — 通知 bandit 算法（raw/documents/2020-09-03-duo-notifications-bandit.md）
+  - 2025-04-22 Get to know the AI behind every Video Call with Lily — List of Facts 记忆、Conversation Prep、Mid-Call Evaluation（raw/documents/2025-04-22-video-call-lily-ai.md）
+  - 2025-12-04 Building an AI agent to remove feature flags（raw/documents/2025-12-04-building-ai-agent-feature-flags.md）
+  - 2025-12-11 Scaling Engineering with Agentic Workflows（raw/documents/2025-12-11-scaling-engineering-with-agentic-workflows.md）
+  - 2026-03-30 Video Call research report（raw/documents/2026-03-30-video-call-research-report.md）
+  - 2026-08-04 How Duolingo Built a Production-Ready AI Agent Platform（raw/documents/2026-08-04-production-ready-ai-agent-platform.md）
+  - 2026-11-04 How We Built an AI Agent to Fix Software Bugs（raw/documents/2026-11-04-ai-bug-fixing-agent.md）
+- B 站视频 BV1HWCtzkEki《拆开 Personal Agent Memory 给你看哦》不是多邻国内容：讲 Claude Code / Anthropic 记忆架构（raw/videos/2026-12-11-personal-agent-memory.md，仅作对照）。
+- 新增 6 张实体卡、1 张综合卡（synthesis/duolingo-duo-personal-agent.md）、6 张结论卡。
+- 检索结论：没有公开的“Duo Personal Agent”单一系统；公开可查的是 Duo 通知 bandit、Lily Video Call 记忆、内部 agent 平台与 agentic workflows 三条线。简报见 reports/duolingo-duo-personal-agent-brief.md。
+
 ## 待办 / 下一步
 
 - 继续加入 Duolingo 其他 AI 工程分享（例如 BV1Aj1Lz2E4h 的测试生成流水线）作为新的 raw 来源，再扩充实体与结论。

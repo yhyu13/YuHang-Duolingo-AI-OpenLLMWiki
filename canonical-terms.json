@@ -145,6 +145,62 @@
         "个人化学习模型"
       ],
       "category": "tool"
+    },
+    {
+      "canonical": "duolingo-video-call-lily",
+      "display": "Video Call with Lily (Duolingo AI 口语角色)",
+      "aliases": [
+        "Video Call with Lily",
+        "Lily 视频通话",
+        "List of Facts 记忆"
+      ],
+      "category": "architecture"
+    },
+    {
+      "canonical": "duolingo-agent-platform",
+      "display": "多邻国 AI Agent 平台 (Duolingo Agent Platform)",
+      "aliases": [
+        "Duolingo Agent Platform",
+        "AgentDefinition",
+        "AgentWorkflow"
+      ],
+      "category": "architecture"
+    },
+    {
+      "canonical": "duolingo-agentic-workflows",
+      "display": "多邻国 Agentic Workflows",
+      "aliases": [
+        "Agentic Workflows",
+        "CodingAgent"
+      ],
+      "category": "pattern"
+    },
+    {
+      "canonical": "duolingo-ai-bug-fixing-agent",
+      "display": "AI STR Fix (多邻国自动修 Bug Agent)",
+      "aliases": [
+        "AI STR Fix",
+        "STR Fix"
+      ],
+      "category": "tool"
+    },
+    {
+      "canonical": "duo-notification-bandit",
+      "display": "Duo 通知个性化 Bandit",
+      "aliases": [
+        "Duo notification bandit",
+        "Hi, it's Duo"
+      ],
+      "category": "tool"
+    },
+    {
+      "canonical": "personal-agent-memory-architecture",
+      "display": "个人智能体记忆架构 (Personal Agent Memory)",
+      "aliases": [
+        "Personal Agent Memory",
+        "Agent 记忆四层"
+      ],
+      "category": "concept"
     }
   ]
 }
