@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "$comment": "Duolingo AI 知识库规范名词词库；抽取 entity 时先对照此表归一别名，防止同义词分裂。",
+  "terms": [
+    {
+      "canonical": "human-in-the-loop",
+      "display": "人在回路 (Human-in-the-Loop)",
+      "aliases": [
+        "HITL",
+        "人类在环",
+        "人在回路"
+      ],
+      "category": "concept"
+    },
+    {
+      "canonical": "cognitive-surrender",
+      "display": "认知投降 (Cognitive Surrender)",
+      "aliases": [
+        "认知让渡",
+        "Cognitive Surrender"
+      ],
+      "category": "concept"
+    },
+    {
+      "canonical": "automation-bias",
+      "display": "自动化偏见 (Automation Bias)",
+      "aliases": [
+        "自动化偏差",
+        "Automation Bias"
+      ],
+      "category": "concept"
+    },
+    {
+      "canonical": "rubber-stamp-review",
+      "display": "橡皮图章式审核 (Rubber-Stamp Review)",
+      "aliases": [
+        "盖章式审批",
+        "Rubber Stamping",
+        "Rubber-Stamp"
+      ],
+      "category": "problem"
+    },
+    {
+      "canonical": "copy-typing-detection",
+      "display": "复制打字检测 (Copy-Typing Detection)",
+      "aliases": [
+        "Copy-Typing Detection",
+        "打字模式检测"
+      ],
+      "category": "tool"
+    },
+    {
+      "canonical": "duolingo-english-test-proctoring",
+      "display": "Duolingo English Test 监考体系 (DET Proctoring)",
+      "aliases": [
+        "DET Proctoring",
+        "DET 监考",
+        "DET AI 监考"
+      ],
+      "category": "architecture"
+    },
+    {
+      "canonical": "discernment-oriented-interaction",
+      "display": "辨别力导向交互 (Discernment-Oriented Interaction)",
+      "aliases": [
+        "Interaction Design for Discernment",
+        "工程化交互",
+        "为辨别力而设计"
+      ],
+      "category": "pattern"
+    },
+    {
+      "canonical": "friction-and-review-gates",
+      "display": "摩擦与复核闸门 (Friction and Review Gates)",
+      "aliases": [
+        "Friction and Review Gates",
+        "有意的减速",
+        "复核闸门"
+      ],
+      "category": "pattern"
+    },
+    {
+      "canonical": "interaction-feedback-data",
+      "display": "交互反馈数据 (Interaction Feedback Data)",
+      "aliases": [
+        "Decision Data",
+        "交互即标签",
+        "反馈数据"
+      ],
+      "category": "pattern"
+    },
+    {
+      "canonical": "evaluation-first-design",
+      "display": "评估先行设计 (Evaluation-First Design)",
+      "aliases": [
+        "Evaluation-First Design",
+        "评估先行"
+      ],
+      "category": "pattern"
+    }
+  ]
+}

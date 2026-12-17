@@ -1,0 +1,18 @@
+{
+  "name": "yuhang-duolingo-ai-openllmwiki",
+  "version": "1.0.0",
+  "description": "Duolingo AI engineering practices wiki built on the YuHang-OpenLLMWiki template",
+  "type": "module",
+  "scripts": {
+    "lint": "node bin/wiki-lint.mjs"
+  },
+  "keywords": [
+    "obsidian",
+    "llm-wiki",
+    "duolingo",
+    "ai-engineering",
+    "human-in-the-loop"
+  ],
+  "author": "Yu Hang",
+  "license": "MIT"
+}
