@@ -4,7 +4,7 @@
 - **模板来源**: https://github.com/yhyu13/YuHang-OpenLLMWiki （GitHub template）
 - **本地路径**: C:/Git-repo-my/个人成长/YuHang-Duolingo-AI-OpenLLMWiki
 - **GitHub**: https://github.com/yhyu13/YuHang-Duolingo-AI-OpenLLMWiki
-- **目标**: 为 PBL 对标 Duolingo 建立持续演进的 Duolingo AI 工程实践知识库；首期来源为 Angel Ortmann Lee 的 AI Engineer 演讲《Build AI Systems for Discernment, Not Approval》及其论文。
+- **目标**: 为 PBL 对标 Duolingo 建立持续演进的 Duolingo AI 工程实践知识库；首期来源为 Angel Ortmann Lee 的 AI Engineer 演讲《Build AI Systems for Discernment, Not Approval》及其论文；第二来源为 Luis von Ahn（多邻国 CEO）2026-04-10 访谈。
 
 ## 本轮已交付
 
@@ -14,8 +14,8 @@
    - raw/videos/2026-07-08-discernment-not-approval-official-notes.md（AI Engineer 官方页面笔记与幻灯片摘要）
    - raw/papers/2025-when-machines-mislead.md（主论文摘要与关键结果/局限）
    - raw/papers/2025-keystroke-analysis.md（配套论文摘要）
-3. 蒸馏 10 张实体卡、3 张综合卡、7 张结论卡；每张结论带 falsification_condition、strongest_dissent 与可追溯 raw/ 行号证据。
-4. 生成 reports/discernment-not-approval-brief.md 作为可读的中文要点简报。
+3. 蒸馏 13 张实体卡、4 张综合卡、12 张结论卡；每张结论带 falsification_condition、strongest_dissent 与可追溯 raw/ 行号证据。
+4. 生成 reports/discernment-not-approval-brief.md 与 reports/duolingo-ceo-ai-interview-brief.md 作为可读的中文要点简报。
 5. 运行 node bin/wiki-lint.mjs 通过契约校验。
 
 ## 核心事实速查
@@ -24,6 +24,14 @@
 - DET 实验：在真实且已获认证分数的场次中植入伪造 copy-typing 警报，审核员不知情；Study 1（2025-01-30 至 02-13，原指南）vs Study 2（2025-07-15 至 07-31，修订指南；2025-03-28 修订）。每项 N=170，不同场次。
 - 结果：审核员校准指标 >90%，仍接受 50% 伪造警报；修订指南要求“AI 只是初报 + 独立视频证据”后，伪造警报拒绝率 50% → 71%（21 个百分点）；真实警报拒绝率 9% → 13%（p = .003）。这是前后研究，不是同时随机分组，存在未观测时间变量。
 - 四个设计原则：① 工程化推理（调查员而非验证者；提前暴露假设、展示取舍）；② 把摩擦与复核闸门放在与风险匹配的位置；③ 每个交互都是标签（捕获批准后 diff、分开检测正确性与违规判定）；④ 评估先行（先定义成功指标与数据，再设计交互）。
+
+## 第二来源：CEO 访谈要点
+
+- B 站 https://www.bilibili.com/video/BV14wQuBeE9E （短链 https://b23.tv/Lfc0Hha）；原片 https://www.youtube.com/watch?v=GDeEATJcbJo ；raw/videos/2026-04-10-duolingo-ceo-ai-interview.md。
+- 组织实践：黄金法则“只用 AI 造福学习者”；产品经理用 AI 做原型；全员 vibe coding 日；Slack 的 best AI practices / AI fails 频道；一度把 AI 使用纳入绩效后撤回。
+- 国际象棋课程：两名非工程师（但有一定技术知识）用 AI 约 6 个月做出课程与原型，CEO 称访谈时 700 万 DAU 学棋；最终版有工程师参与。
+- 诚实口径：AI 提效是局部的、非公司级 10 倍；AI 编码失败路径难 debug；批量生成故事约 30/100 可用；AI 对既有代码库不如新代码库。
+- 其他：多邻国称从未裁员；股价跌 82% 与主动转向“抓用户而非短期变现”有关；语言学习需求被 CEO 认为不会因 AI 翻译消失（但这是有商业立场的观点）。
 
 ## 待办 / 下一步
 

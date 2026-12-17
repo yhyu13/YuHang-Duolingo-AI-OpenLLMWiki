@@ -13,15 +13,16 @@
 | AI Engineer 官方 talk 页 | https://ai.engineer/talks/CDqzWpwkSls-build-ai-systems-for-discernment-not-approval-angel-ortmann-lee-duolingo | 官方校正逐字稿、章节、要点与幻灯片笔记 |
 | 论文（主） | https://aclanthology.org/2025.aimecon-wip.11.pdf | Belzak, Niu, Ortmann Lee (2025), *When Machines Mislead: Human Review of Erroneous AI Cheating Signals*, AIME-Con 2025 WIP, pp. 90–97 |
 | 论文（配套） | https://aclanthology.org/2025.aimecon-wip.13.pdf | Niu et al. (2025), *Keystroke Analysis in Digital Test Security*, AIME-Con 2025 WIP, pp. 107–116 |
+| B 站视频：多邻国 CEO 访谈（只贴链接） | https://www.bilibili.com/video/BV14wQuBeE9E （短链 https://b23.tv/Lfc0Hha） | UP 主 GoldenSpiderAI，2026-04-11；44:25；Luis von Ahn 访谈（原片 YouTube https://www.youtube.com/watch?v=GDeEATJcbJo ，Silicon Valley Girl，2026-04-10）；自动英文字幕存 raw/videos/2026-04-10-duolingo-ceo-ai-interview.md |
 
 > 本仓库不保存视频文件，只记录视频链接、元数据、逐字稿与论文证据。原始证据在 raw/ 中；raw/ 初始化后按 AGENTS.md 视为只读、只追加。
 
 ## 知识地图
 
-- **实体（entity/，10 张）**：human-in-the-loop、cognitive-surrender、automation-bias、rubber-stamp-review、copy-typing-detection、duolingo-english-test-proctoring、discernment-oriented-interaction、friction-and-review-gates、interaction-feedback-data、evaluation-first-design
-- **综合（synthesis/，3 张）**：human-oversight-failure-loop、discernment-by-design、det-proctoring-case
-- **结论（conclusion/，7 张）**：human-review-is-not-discernment、require-independent-evidence、separate-detection-from-policy、capture-post-approval-diff、every-interaction-is-a-label、evaluation-before-interface、friction-matched-to-stakes
-- **可读简报**：reports/discernment-not-approval-brief.md
+- **实体（entity/，13 张）**：human-in-the-loop、cognitive-surrender、automation-bias、rubber-stamp-review、copy-typing-detection、duolingo-english-test-proctoring、discernment-oriented-interaction、friction-and-review-gates、interaction-feedback-data、evaluation-first-design、vibe-coding-at-duolingo、duolingo-chess-ai-course、ai-productivity-in-pockets
+- **综合（synthesis/，4 张）**：human-oversight-failure-loop、discernment-by-design、det-proctoring-case、duolingo-ai-operating-model
+- **结论（conclusion/，12 张）**：human-review-is-not-discernment、require-independent-evidence、separate-detection-from-policy、capture-post-approval-diff、every-interaction-is-a-label、evaluation-before-interface、friction-matched-to-stakes、ai-coding-gains-are-pocketed、vibe-coding-needs-basic-programming、ai-content-needs-human-checking、duolingo-ai-golden-rule、language-learning-demand-not-killed-by-ai
+- **可读简报**：reports/discernment-not-approval-brief.md、reports/duolingo-ceo-ai-interview-brief.md
 
 ## 阅读顺序
 

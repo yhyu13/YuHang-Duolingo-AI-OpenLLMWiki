@@ -97,6 +97,34 @@
         "评估先行"
       ],
       "category": "pattern"
+    },
+    {
+      "canonical": "vibe-coding-at-duolingo",
+      "display": "多邻国 Vibe Coding 实践 (Vibe Coding at Duolingo)",
+      "aliases": [
+        "Vibe Coding",
+        "氛围编程",
+        "全员 vibe coding"
+      ],
+      "category": "pattern"
+    },
+    {
+      "canonical": "duolingo-chess-ai-course",
+      "display": "多邻国国际象棋课程 (Duolingo Chess)",
+      "aliases": [
+        "Duolingo Chess",
+        "多邻国象棋"
+      ],
+      "category": "architecture"
+    },
+    {
+      "canonical": "ai-productivity-in-pockets",
+      "display": "AI 局部提效 (AI Productivity in Pockets)",
+      "aliases": [
+        "AI Productivity in Pockets",
+        "多邻国 AI 失效"
+      ],
+      "category": "problem"
     }
   ]
 }
