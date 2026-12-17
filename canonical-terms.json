@@ -135,6 +135,16 @@
         "Duolingo AI Transformation"
       ],
       "category": "pattern"
+    },
+    {
+      "canonical": "birdbrain-adaptive-learning",
+      "display": "BirdBrain 自适应学习 (BirdBrain Adaptive Learning)",
+      "aliases": [
+        "BirdBrain",
+        "自适应学习",
+        "个人化学习模型"
+      ],
+      "category": "tool"
     }
   ]
 }

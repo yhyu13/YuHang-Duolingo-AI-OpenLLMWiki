@@ -6,6 +6,7 @@ confidence: high-inference
 evidence_sources:
   - "[[raw/videos/2026-04-10-duolingo-ceo-ai-interview.md#L553-L580]]"
   - "[[raw/videos/2026-04-10-duolingo-ceo-ai-interview.md#L619-L641]]"
+  - "[[raw/videos/2023-09-28-cgtn-duolingo-ai-language-learning.md#L18-L29]]"
 related_entities:
   - "[[entity/duolingo-chess-ai-course]]"
   - "[[entity/duolingo-english-test-proctoring]]"
@@ -20,6 +21,7 @@ updated: 2026-12-17
 多邻国 CEO 认为 AI 翻译不会让语言学习消失：多邻国 1 亿多活跃用户中约一半把学语言当兴趣，另一半是学英语的刚需；就像 1997 年计算机已胜过人类下棋，今天学棋的人反而更多。
 
 ### 论证链条 (Chain of Reasoning)
+0. **早期证据**：2023 年 CGTN 报道已记录同一论证——全球约 12 亿人在学新语言且人数在增长；机器翻译近十年很好，但若想移居或做生意就不够用；计算机下棋强于人类，但下棋的人反而更多（[[raw/videos/2023-09-28-cgtn-duolingo-ai-language-learning.md#L18-L29]]）。
 1. **经验现象 (Observation)**：CEO 说多邻国超过 1 亿活跃用户，一半是兴趣学习，另一半学英语；学棋在计算机胜过人类后反而更流行（[[raw/videos/2026-04-10-duolingo-ceo-ai-interview.md#L553-L580]]）。
 2. **机制演绎 (Deduction)**：兴趣型学习与身份/教育/移民等英语刚需，不会因翻译工具存在而自动消失；公司称看到学语言的需求上升而非下降（[[raw/videos/2026-04-10-duolingo-ceo-ai-interview.md#L631-L641]]）。
 3. **备选解释排除 (Alternative Rejection)**：CEO 承认部分短期旅行学习需求会减少，翻译/口译等细分市场会变化（[[raw/videos/2026-04-10-duolingo-ceo-ai-interview.md#L613-L629]]），但认为这不是多邻国用户的主流。

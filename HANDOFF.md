@@ -14,7 +14,7 @@
    - raw/videos/2026-07-08-discernment-not-approval-official-notes.md（AI Engineer 官方页面笔记与幻灯片摘要）
    - raw/papers/2025-when-machines-mislead.md（主论文摘要与关键结果/局限）
    - raw/papers/2025-keystroke-analysis.md（配套论文摘要）
-3. 蒸馏 14 张实体卡、4 张综合卡、14 张结论卡；每张结论带 falsification_condition、strongest_dissent 与可追溯 raw/ 行号证据。
+3. 蒸馏 15 张实体卡、4 张综合卡、14 张结论卡；每张结论带 falsification_condition、strongest_dissent 与可追溯 raw/ 行号证据。
 4. 生成 reports/discernment-not-approval-brief.md 与 reports/duolingo-ceo-ai-interview-brief.md 作为可读的中文要点简报。
 5. 运行 node bin/wiki-lint.mjs 通过契约校验。
 
@@ -38,6 +38,12 @@
 - B 站 https://www.bilibili.com/video/BV1E8oGB6EBU （短链 https://b23.tv/svN2IKs）；UP 主 hooooooolyGod，2026-04-24，7:15；raw/videos/2026-04-24-duolingo-ai-transformation-case.md。
 - 要点：2023 起引入 GPT-4 / Max；双引擎 GPT-4 + BirdBrain；Roleplay / Explain My Answer / Video Call with Lily；内容生产改为 AI 草稿 + 算法筛选 + 人类审核；岗位转向 AI 协调与质量审核；2025-04 AI 优先全员信后出现用户反弹。
 - 注意：第三方解说、播放量低，数字（148 门课程、4050 万 DAU、7.48 亿营收、236 亿美元估值等）未在本仓库对照官方财报核实；与 CEO 访谈“从未裁员”（全职员工）口径需区分承包商调整。
+
+## 第四来源：CGTN 2023 报道（AI 与语言学习）
+
+- B 站 https://www.bilibili.com/video/BV1v84y1U7vq （短链 https://b23.tv/BMse6QN）；UP 主 CGTN，2023-09-28，3:23；raw/videos/2023-09-28-cgtn-duolingo-ai-language-learning.md。
+- 要点：全球约 12 亿人学新语言且在增长；机器翻译已很好但移居/做生意仍不够用；计算机下棋更强但下棋人更多；多邻国从创立起用 AI 做个性化练习，并用 AI 做多轮对话练习，目标是接近一对一真人导师；正扩展到数学、音乐等科目。
+- 注意：英文原声、CGTN 新闻报道；本地 whisper 英文转写。
 
 ## 待办 / 下一步
 
