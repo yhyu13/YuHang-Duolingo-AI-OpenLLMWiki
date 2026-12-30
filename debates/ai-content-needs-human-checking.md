@@ -4,20 +4,23 @@ target_card: "conclusion/ai-content-needs-human-checking"
 verdict_status: guard
 epistemic_zone: truth_core
 counsel_run_id: "aa69941f-d2eb-4dfc-8a3f-7c06a5a05318"
-counsel_model: "flash"
+counsel_model: "gemini-4-hydrogen-tiered-high (flash)"
+counsel_trace: "debates/traces/session-traces.zip#counsel--aa69941f-d2eb-4dfc-8a3f-7c06a5a05318.transcript.jsonl"
 prosecutor_run_id: "efcc2cfa-1a5a-4ae3-8bd0-0980ab60e0fb"
-prosecutor_model: "pro"
+prosecutor_model: "gemini-4-carbon-high (pro)"
+prosecutor_trace: "debates/traces/session-traces.zip#prosecutor--efcc2cfa-1a5a-4ae3-8bd0-0980ab60e0fb.transcript.jsonl"
 judge_run_id: "12711e6e-76ae-47da-b946-82a61031c263"
-judge_model: "pro"
+judge_model: "gemini-4-carbon-high (pro)"
+judge_trace: "debates/traces/session-traces.zip#judge--12711e6e-76ae-47da-b946-82a61031c263.transcript.jsonl"
 updated: 2026-12-30
 ---
 
 # Pro-Forum Debate Receipt — `conclusion/ai-content-needs-human-checking`
 
 - **Verdict Status**: `guard` (`epistemic_zone: truth_core`, `assertable: true`)
-- **Seat 1 (Counsel)**: `aa69941f-d2eb-4dfc-8a3f-7c06a5a05318` (flash)
-- **Seat 2 (Prosecutor)**: `efcc2cfa-1a5a-4ae3-8bd0-0980ab60e0fb` (pro)
-- **Seat 3 (Epistemic Judge)**: `12711e6e-76ae-47da-b946-82a61031c263` (pro)
+- **Seat 1 (Counsel)**: `aa69941f-d2eb-4dfc-8a3f-7c06a5a05318` (`gemini-4-hydrogen-tiered-high (flash)`) — Trace: `debates/traces/session-traces.zip#counsel--aa69941f-d2eb-4dfc-8a3f-7c06a5a05318.transcript.jsonl`
+- **Seat 2 (Prosecutor)**: `efcc2cfa-1a5a-4ae3-8bd0-0980ab60e0fb` (`gemini-4-carbon-high (pro)`) — Trace: `debates/traces/session-traces.zip#prosecutor--efcc2cfa-1a5a-4ae3-8bd0-0980ab60e0fb.transcript.jsonl`
+- **Seat 3 (Epistemic Judge)**: `12711e6e-76ae-47da-b946-82a61031c263` (`gemini-4-carbon-high (pro)`) — Trace: `debates/traces/session-traces.zip#judge--12711e6e-76ae-47da-b946-82a61031c263.transcript.jsonl`
 - **Split Lineage Note**: Ordered split companion card: conclusion/ai-content-needs-human-checking--refuted.md (refuted)
 
 ## 1. Seat 1 — Counsel Brief & Entailment Map

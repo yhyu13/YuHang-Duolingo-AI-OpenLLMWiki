@@ -4,20 +4,23 @@ target_card: "conclusion/human-review-is-not-discernment"
 verdict_status: conditional
 epistemic_zone: truth_core
 counsel_run_id: "d29f6477-a488-4064-a138-9a81122bb7ae"
-counsel_model: "flash"
+counsel_model: "gemini-4-hydrogen-tiered-high (flash)"
+counsel_trace: "debates/traces/session-traces.zip#counsel--d29f6477-a488-4064-a138-9a81122bb7ae.transcript.jsonl"
 prosecutor_run_id: "287061bc-69fd-4562-84aa-bbe9bdcdca1c"
-prosecutor_model: "pro"
+prosecutor_model: "gemini-4-carbon-high (pro)"
+prosecutor_trace: "debates/traces/session-traces.zip#prosecutor--287061bc-69fd-4562-84aa-bbe9bdcdca1c.transcript.jsonl"
 judge_run_id: "27d2955b-352e-4f1d-8825-cd4b14b77aa0"
-judge_model: "pro"
+judge_model: "gemini-4-carbon-high (pro)"
+judge_trace: "debates/traces/session-traces.zip#judge--27d2955b-352e-4f1d-8825-cd4b14b77aa0.transcript.jsonl"
 updated: 2026-12-30
 ---
 
 # Pro-Forum Debate Receipt — `conclusion/human-review-is-not-discernment`
 
 - **Verdict Status**: `conditional` (`epistemic_zone: truth_core`, `assertable: true`)
-- **Seat 1 (Counsel)**: `d29f6477-a488-4064-a138-9a81122bb7ae` (flash)
-- **Seat 2 (Prosecutor)**: `287061bc-69fd-4562-84aa-bbe9bdcdca1c` (pro)
-- **Seat 3 (Epistemic Judge)**: `27d2955b-352e-4f1d-8825-cd4b14b77aa0` (pro)
+- **Seat 1 (Counsel)**: `d29f6477-a488-4064-a138-9a81122bb7ae` (`gemini-4-hydrogen-tiered-high (flash)`) — Trace: `debates/traces/session-traces.zip#counsel--d29f6477-a488-4064-a138-9a81122bb7ae.transcript.jsonl`
+- **Seat 2 (Prosecutor)**: `287061bc-69fd-4562-84aa-bbe9bdcdca1c` (`gemini-4-carbon-high (pro)`) — Trace: `debates/traces/session-traces.zip#prosecutor--287061bc-69fd-4562-84aa-bbe9bdcdca1c.transcript.jsonl`
+- **Seat 3 (Epistemic Judge)**: `27d2955b-352e-4f1d-8825-cd4b14b77aa0` (`gemini-4-carbon-high (pro)`) — Trace: `debates/traces/session-traces.zip#judge--27d2955b-352e-4f1d-8825-cd4b14b77aa0.transcript.jsonl`
 - **Split Lineage Note**: Ordered split companion card: conclusion/human-review-is-not-discernment--refuted.md (refuted)
 
 ## 1. Seat 1 — Counsel Brief & Entailment Map
