@@ -1,21 +1,32 @@
 ---
 type: conclusion
-claim: "把人类放进审批环不等于获得独立判断；缺少证据要求时专家也会盖章式通过"
-status: solid
-confidence: high-inference
+claim: "DET 盲测实验中，校准超 90% 的监考员在含异常打字旧指南下模型隐含接受了 50% 伪造警报"
+status: conditional
+confidence: fact
+scope_boundary: "严格限定于 DET 2025 Study 1（N=170 个历史无作弊已认证场次、盲态植入单一伪造 copy-typing 信号）：（1）50% 为模型隐含估计值而非生产环境误判率，且存在强烈考生国籍异质性（中国籍考生假警报拒绝率显著低于西方考生，β=-2.230, p<.001，#L22）；（2）旧版指南将“异常打字模式”列为判据（#L16），监考员仅看视频难以证伪 AI 击键警报，混杂了规则遵从与自动化偏见，且改指南后 Study 2 仍有 29% 假警报被接受（#L20）；（3）论文声明样本量与信号类型受限（#L23）。"
+supersedes:
+  - "[[conclusion/human-review-is-not-discernment--refuted]]"
 evidence_sources:
   - "[[raw/videos/2026-07-08-build-ai-systems-for-discernment-not-approval.md#L78-L82]]"
-  - "[[raw/papers/2025-when-machines-mislead.md#L10-L12]]"
+  - "[[raw/papers/2025-when-machines-mislead.md#L10-L10]]"
+  - "[[raw/papers/2025-when-machines-mislead.md#L15-L23]]"
   - "[[raw/videos/2026-07-08-discernment-not-approval-official-notes.md#L54-L56]]"
+evidence_hashes:
+  - "raw/videos/2026-07-08-build-ai-systems-for-discernment-not-approval.md#L78-L82:ddada848382d3d764b5ae460abeaaf195102df68d4853cc7cca32921aeca4fbe"
+  - "raw/papers/2025-when-machines-mislead.md#L10-L10:61cc82af6fefadc3748e78c8f5f6711e2879a11327004e34b27ac1cee06bae56"
+  - "raw/papers/2025-when-machines-mislead.md#L15-L23:795e591e63245a7ba03da6a9b4afd1a946555e5b87a1ab1c5e7dd3b5b6f5f044"
+  - "raw/videos/2026-07-08-discernment-not-approval-official-notes.md#L54-L56:39c1a6e2f0a0d0366d490584f95377188d7e6a2a8c0f47853cf878be0f568d43"
 related_entities:
   - "[[entity/human-in-the-loop]]"
   - "[[entity/automation-bias]]"
   - "[[entity/rubber-stamp-review]]"
   - "[[entity/duolingo-english-test-proctoring]]"
-falsification_condition: "若预注册、随机分组的前瞻实验显示，经过校准的审核员在没有额外证据要求时仍能拒绝绝大多数伪造警报，则该结论失效。"
-strongest_dissent: "实验中的伪造警报由研究者植入、审核员并不知情，且只测了 copy-typing 一种信号；生产环境上下文不同，50% 的接受率未必能外推。"
-updated: 2026-12-17
+falsification_condition: "若在同等盲态植入伪造 copy-typing 警报且保留无独立视频佐证要求旧指南的复现实验中，高校准监考员在各考生群体上均能稳定拒绝绝大多数（如 ≥90%）伪造警报，则本实验结论失效。"
+strongest_dissent: "旧指南本身允许凭“异常打字模式”判定，而监考员在视频中无法直接否定底层击键模型看到的时序特征，故 50% 接受率并非纯粹“不思考盖章”，而是部分源于规则设计本身要求采信非视觉特征。"
+debate_ref: "debates/human-review-is-not-discernment.md"
+updated: 2026-12-30
 ---
+
 
 # 人类审批不等于独立判断
 
@@ -35,3 +46,10 @@ updated: 2026-12-17
 
 ### 采纳代价与代偿 (Cost & Trade-offs)
 承认“有人类审批≠有判断”，意味着不能把“human-in-the-loop”当作合规或安全卖点；必须投入交互改造、证据标准与持续监测。
+
+### 三席辩论裁决摘要 (Pro-Forum Tribunal Verdict)
+- **裁决状态**: `conditional` (`epistemic_zone: truth_core`, `confidence: fact`)
+- **适用边界 (scope_boundary`)**: 严格限定于 DET 2025 Study 1（N=170 个历史无作弊已认证场次、盲态植入单一伪造 copy-typing 信号）：（1）50% 为模型隐含估计值而非生产环境误判率，且存在强烈考生国籍异质性（中国籍考生假警报拒绝率显著低于西方考生，β=-2.230, p<.001，#L22）；（2）旧版指南将“异常打字模式”列为判据（#L16），监考员仅看视频难以证伪 AI 击键警报，混杂了规则遵从与自动化偏见，且改指南后 Study 2 仍有 29% 假警报被接受（#L20）；（3）论文声明样本量与信号类型受限（#L23）。
+- **辩论回执**: [[debates/human-review-is-not-discernment.md]]
+- **辅助分拆卡片**: [[conclusion/human-review-is-not-discernment--refuted]] (`refuted`)
+- **裁决理由**: 采纳检方 IND-01（fatal）及 IND-02、IND-03（scope_leak）：原卡将单一样本（N=170）、单一非视觉击键警报的盲测结果无条件外推为一切审批环的普适定律，超出论文 #L23 的显式范围限制，依律 2 禁止 verified。同时，Study 1 实测数据确凿（confidence: fact），故收敛为受控边界下的 conditional 经验结论，并在边界中完整披露旧指南包含“异常打字模式”条目（#L16）、考生国籍显著差异（中国籍 vs 西方 β=-2.230, p<.001，#L22）及 Study 2 残余 29% 误接受率（#L20）。依律 1 将含空行与标题行的 #L10-L12 修正为精确摘要行 #L10-L10 与实证要点 #L15-L23；并依律 4 将被该实验直接证伪的“高校准人工复核无需独立佐证规则即可可靠拦截假警报”朴素假设归档至辅助账本（refuted）。
