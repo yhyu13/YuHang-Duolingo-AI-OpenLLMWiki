@@ -1,0 +1,672 @@
+{
+  "schema_version": "2.1.0",
+  "trace_standard": "openllmwiki-pro-forum-trace-v1",
+  "zip_archive": "debates/traces/session-traces.zip",
+  "zip_size_bytes": 132180,
+  "zip_sha256": "22710c3c03dc2e8dd1f69ceec64c14d3100cffdf066c50e67d2566025d4dff2a",
+  "receipt_count": 28,
+  "unique_session_count": 6,
+  "total_tokens_across_sessions": 4446003,
+  "sessions": [
+    {
+      "conversation_id": "12711e6e-76ae-47da-b946-82a61031c263",
+      "seat_roles": [
+        "judge"
+      ],
+      "exact_host_models": [
+        "gemini-4-carbon-high"
+      ],
+      "model_tier": "pro",
+      "model_label": "gemini-4-carbon-high (pro)",
+      "planner_turns": 6,
+      "jsonl_events": 25,
+      "input_tokens": 124996,
+      "cache_read_tokens": 532931,
+      "output_tokens": 33228,
+      "total_tokens": 691155,
+      "first_step_utc": "2026-12-30T04:01:40Z",
+      "last_step_utc": "2026-12-30T04:06:37Z",
+      "zip_archive": "debates/traces/session-traces.zip",
+      "zip_entry": "judge--12711e6e-76ae-47da-b946-82a61031c263.transcript.jsonl",
+      "trace_uri": "debates/traces/session-traces.zip#judge--12711e6e-76ae-47da-b946-82a61031c263.transcript.jsonl",
+      "archived_jsonl_bytes": 68436,
+      "archived_jsonl_sha256": "538504a9ef3ee337e1ece561eb29def3effeab3f5c2e12cacc9e065040a2b1fd",
+      "adjudicated_cards": [
+        {
+          "seat": "judge",
+          "target_card": "conclusion/agent-context-belongs-in-files-not-prompts",
+          "debate_receipt": "debates/agent-context-belongs-in-files-not-prompts.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/agent-definition-should-separate-from-execution--agnostic",
+          "debate_receipt": "debates/agent-definition-should-separate-from-execution--agnostic.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/agent-definition-should-separate-from-execution",
+          "debate_receipt": "debates/agent-definition-should-separate-from-execution.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/agent-evals-must-inspect-diffs-not-prose",
+          "debate_receipt": "debates/agent-evals-must-inspect-diffs-not-prose.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/agentic-workflows-are-accessible-to-non-engineers--agnostic",
+          "debate_receipt": "debates/agentic-workflows-are-accessible-to-non-engineers--agnostic.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/agentic-workflows-are-accessible-to-non-engineers",
+          "debate_receipt": "debates/agentic-workflows-are-accessible-to-non-engineers.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/ai-coding-gains-are-pocketed",
+          "debate_receipt": "debates/ai-coding-gains-are-pocketed.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/ai-content-needs-human-checking--refuted",
+          "debate_receipt": "debates/ai-content-needs-human-checking--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/ai-content-needs-human-checking",
+          "debate_receipt": "debates/ai-content-needs-human-checking.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/ai-first-narrative-trust-cost",
+          "debate_receipt": "debates/ai-first-narrative-trust-cost.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/ai-first-role-redefinition",
+          "debate_receipt": "debates/ai-first-role-redefinition.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/capture-post-approval-diff",
+          "debate_receipt": "debates/capture-post-approval-diff.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/character-memory-is-extracted-facts-list",
+          "debate_receipt": "debates/character-memory-is-extracted-facts-list.md",
+          "verdict_status": "conditional"
+        }
+      ]
+    },
+    {
+      "conversation_id": "27d2955b-352e-4f1d-8825-cd4b14b77aa0",
+      "seat_roles": [
+        "judge"
+      ],
+      "exact_host_models": [
+        "gemini-4-carbon-high"
+      ],
+      "model_tier": "pro",
+      "model_label": "gemini-4-carbon-high (pro)",
+      "planner_turns": 6,
+      "jsonl_events": 26,
+      "input_tokens": 144790,
+      "cache_read_tokens": 575118,
+      "output_tokens": 35837,
+      "total_tokens": 755745,
+      "first_step_utc": "2026-12-30T04:05:50Z",
+      "last_step_utc": "2026-12-30T04:11:15Z",
+      "zip_archive": "debates/traces/session-traces.zip",
+      "zip_entry": "judge--27d2955b-352e-4f1d-8825-cd4b14b77aa0.transcript.jsonl",
+      "trace_uri": "debates/traces/session-traces.zip#judge--27d2955b-352e-4f1d-8825-cd4b14b77aa0.transcript.jsonl",
+      "archived_jsonl_bytes": 73714,
+      "archived_jsonl_sha256": "e19b7f23523b7c21000394d3cc289491681ea45dcce2c5228344cd68b3d8092f",
+      "adjudicated_cards": [
+        {
+          "seat": "judge",
+          "target_card": "conclusion/duolingo-ai-golden-rule--refuted",
+          "debate_receipt": "debates/duolingo-ai-golden-rule--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/duolingo-ai-golden-rule",
+          "debate_receipt": "debates/duolingo-ai-golden-rule.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/evaluation-before-interface",
+          "debate_receipt": "debates/evaluation-before-interface.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/every-interaction-is-a-label--agnostic",
+          "debate_receipt": "debates/every-interaction-is-a-label--agnostic.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/every-interaction-is-a-label",
+          "debate_receipt": "debates/every-interaction-is-a-label.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/friction-matched-to-stakes",
+          "debate_receipt": "debates/friction-matched-to-stakes.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/human-review-is-not-discernment--refuted",
+          "debate_receipt": "debates/human-review-is-not-discernment--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/human-review-is-not-discernment",
+          "debate_receipt": "debates/human-review-is-not-discernment.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/language-learning-demand-not-killed-by-ai",
+          "debate_receipt": "debates/language-learning-demand-not-killed-by-ai.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/raw-records-are-the-ground-truth-for-memory-correction--refuted",
+          "debate_receipt": "debates/raw-records-are-the-ground-truth-for-memory-correction--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/raw-records-are-the-ground-truth-for-memory-correction",
+          "debate_receipt": "debates/raw-records-are-the-ground-truth-for-memory-correction.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/require-independent-evidence--refuted",
+          "debate_receipt": "debates/require-independent-evidence--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/require-independent-evidence",
+          "debate_receipt": "debates/require-independent-evidence.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/separate-detection-from-policy",
+          "debate_receipt": "debates/separate-detection-from-policy.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "judge",
+          "target_card": "conclusion/vibe-coding-needs-basic-programming",
+          "debate_receipt": "debates/vibe-coding-needs-basic-programming.md",
+          "verdict_status": "agnostic"
+        }
+      ]
+    },
+    {
+      "conversation_id": "287061bc-69fd-4562-84aa-bbe9bdcdca1c",
+      "seat_roles": [
+        "prosecutor"
+      ],
+      "exact_host_models": [
+        "gemini-4-carbon-high"
+      ],
+      "model_tier": "pro",
+      "model_label": "gemini-4-carbon-high (pro)",
+      "planner_turns": 8,
+      "jsonl_events": 28,
+      "input_tokens": 168196,
+      "cache_read_tokens": 853478,
+      "output_tokens": 56293,
+      "total_tokens": 1077967,
+      "first_step_utc": "2026-12-30T03:57:00Z",
+      "last_step_utc": "2026-12-30T04:05:14Z",
+      "zip_archive": "debates/traces/session-traces.zip",
+      "zip_entry": "prosecutor--287061bc-69fd-4562-84aa-bbe9bdcdca1c.transcript.jsonl",
+      "trace_uri": "debates/traces/session-traces.zip#prosecutor--287061bc-69fd-4562-84aa-bbe9bdcdca1c.transcript.jsonl",
+      "archived_jsonl_bytes": 68967,
+      "archived_jsonl_sha256": "2b2e707e63659131daf244c7caf9f435f8a100bc127177b60cb7be2115a885e8",
+      "adjudicated_cards": [
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/duolingo-ai-golden-rule--refuted",
+          "debate_receipt": "debates/duolingo-ai-golden-rule--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/duolingo-ai-golden-rule",
+          "debate_receipt": "debates/duolingo-ai-golden-rule.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/evaluation-before-interface",
+          "debate_receipt": "debates/evaluation-before-interface.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/every-interaction-is-a-label--agnostic",
+          "debate_receipt": "debates/every-interaction-is-a-label--agnostic.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/every-interaction-is-a-label",
+          "debate_receipt": "debates/every-interaction-is-a-label.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/friction-matched-to-stakes",
+          "debate_receipt": "debates/friction-matched-to-stakes.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/human-review-is-not-discernment--refuted",
+          "debate_receipt": "debates/human-review-is-not-discernment--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/human-review-is-not-discernment",
+          "debate_receipt": "debates/human-review-is-not-discernment.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/language-learning-demand-not-killed-by-ai",
+          "debate_receipt": "debates/language-learning-demand-not-killed-by-ai.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/raw-records-are-the-ground-truth-for-memory-correction--refuted",
+          "debate_receipt": "debates/raw-records-are-the-ground-truth-for-memory-correction--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/raw-records-are-the-ground-truth-for-memory-correction",
+          "debate_receipt": "debates/raw-records-are-the-ground-truth-for-memory-correction.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/require-independent-evidence--refuted",
+          "debate_receipt": "debates/require-independent-evidence--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/require-independent-evidence",
+          "debate_receipt": "debates/require-independent-evidence.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/separate-detection-from-policy",
+          "debate_receipt": "debates/separate-detection-from-policy.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/vibe-coding-needs-basic-programming",
+          "debate_receipt": "debates/vibe-coding-needs-basic-programming.md",
+          "verdict_status": "agnostic"
+        }
+      ]
+    },
+    {
+      "conversation_id": "aa69941f-d2eb-4dfc-8a3f-7c06a5a05318",
+      "seat_roles": [
+        "counsel"
+      ],
+      "exact_host_models": [
+        "gemini-4-hydrogen-tiered-high"
+      ],
+      "model_tier": "flash",
+      "model_label": "gemini-4-hydrogen-tiered-high (flash)",
+      "planner_turns": 6,
+      "jsonl_events": 18,
+      "input_tokens": 108929,
+      "cache_read_tokens": 402542,
+      "output_tokens": 25138,
+      "total_tokens": 536609,
+      "first_step_utc": "2026-12-30T03:49:20Z",
+      "last_step_utc": "2026-12-30T03:50:53Z",
+      "zip_archive": "debates/traces/session-traces.zip",
+      "zip_entry": "counsel--aa69941f-d2eb-4dfc-8a3f-7c06a5a05318.transcript.jsonl",
+      "trace_uri": "debates/traces/session-traces.zip#counsel--aa69941f-d2eb-4dfc-8a3f-7c06a5a05318.transcript.jsonl",
+      "archived_jsonl_bytes": 41419,
+      "archived_jsonl_sha256": "998c90a72fc88813198a0515bb6485ac3445c7d84b3cac6093ffc00036487ad0",
+      "adjudicated_cards": [
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/agent-context-belongs-in-files-not-prompts",
+          "debate_receipt": "debates/agent-context-belongs-in-files-not-prompts.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/agent-definition-should-separate-from-execution--agnostic",
+          "debate_receipt": "debates/agent-definition-should-separate-from-execution--agnostic.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/agent-definition-should-separate-from-execution",
+          "debate_receipt": "debates/agent-definition-should-separate-from-execution.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/agent-evals-must-inspect-diffs-not-prose",
+          "debate_receipt": "debates/agent-evals-must-inspect-diffs-not-prose.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/agentic-workflows-are-accessible-to-non-engineers--agnostic",
+          "debate_receipt": "debates/agentic-workflows-are-accessible-to-non-engineers--agnostic.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/agentic-workflows-are-accessible-to-non-engineers",
+          "debate_receipt": "debates/agentic-workflows-are-accessible-to-non-engineers.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/ai-coding-gains-are-pocketed",
+          "debate_receipt": "debates/ai-coding-gains-are-pocketed.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/ai-content-needs-human-checking--refuted",
+          "debate_receipt": "debates/ai-content-needs-human-checking--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/ai-content-needs-human-checking",
+          "debate_receipt": "debates/ai-content-needs-human-checking.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/ai-first-narrative-trust-cost",
+          "debate_receipt": "debates/ai-first-narrative-trust-cost.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/ai-first-role-redefinition",
+          "debate_receipt": "debates/ai-first-role-redefinition.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/capture-post-approval-diff",
+          "debate_receipt": "debates/capture-post-approval-diff.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/character-memory-is-extracted-facts-list",
+          "debate_receipt": "debates/character-memory-is-extracted-facts-list.md",
+          "verdict_status": "conditional"
+        }
+      ]
+    },
+    {
+      "conversation_id": "d29f6477-a488-4064-a138-9a81122bb7ae",
+      "seat_roles": [
+        "counsel"
+      ],
+      "exact_host_models": [
+        "gemini-4-hydrogen-tiered-high"
+      ],
+      "model_tier": "flash",
+      "model_label": "gemini-4-hydrogen-tiered-high (flash)",
+      "planner_turns": 8,
+      "jsonl_events": 22,
+      "input_tokens": 120731,
+      "cache_read_tokens": 645023,
+      "output_tokens": 24790,
+      "total_tokens": 790544,
+      "first_step_utc": "2026-12-30T03:50:28Z",
+      "last_step_utc": "2026-12-30T03:52:05Z",
+      "zip_archive": "debates/traces/session-traces.zip",
+      "zip_entry": "counsel--d29f6477-a488-4064-a138-9a81122bb7ae.transcript.jsonl",
+      "trace_uri": "debates/traces/session-traces.zip#counsel--d29f6477-a488-4064-a138-9a81122bb7ae.transcript.jsonl",
+      "archived_jsonl_bytes": 45866,
+      "archived_jsonl_sha256": "1e36620a7f6048c092cf463ab6ac768ca9253a931bc465f856c8a2d4cf3d9d3a",
+      "adjudicated_cards": [
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/duolingo-ai-golden-rule--refuted",
+          "debate_receipt": "debates/duolingo-ai-golden-rule--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/duolingo-ai-golden-rule",
+          "debate_receipt": "debates/duolingo-ai-golden-rule.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/evaluation-before-interface",
+          "debate_receipt": "debates/evaluation-before-interface.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/every-interaction-is-a-label--agnostic",
+          "debate_receipt": "debates/every-interaction-is-a-label--agnostic.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/every-interaction-is-a-label",
+          "debate_receipt": "debates/every-interaction-is-a-label.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/friction-matched-to-stakes",
+          "debate_receipt": "debates/friction-matched-to-stakes.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/human-review-is-not-discernment--refuted",
+          "debate_receipt": "debates/human-review-is-not-discernment--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/human-review-is-not-discernment",
+          "debate_receipt": "debates/human-review-is-not-discernment.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/language-learning-demand-not-killed-by-ai",
+          "debate_receipt": "debates/language-learning-demand-not-killed-by-ai.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/raw-records-are-the-ground-truth-for-memory-correction--refuted",
+          "debate_receipt": "debates/raw-records-are-the-ground-truth-for-memory-correction--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/raw-records-are-the-ground-truth-for-memory-correction",
+          "debate_receipt": "debates/raw-records-are-the-ground-truth-for-memory-correction.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/require-independent-evidence--refuted",
+          "debate_receipt": "debates/require-independent-evidence--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/require-independent-evidence",
+          "debate_receipt": "debates/require-independent-evidence.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/separate-detection-from-policy",
+          "debate_receipt": "debates/separate-detection-from-policy.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "counsel",
+          "target_card": "conclusion/vibe-coding-needs-basic-programming",
+          "debate_receipt": "debates/vibe-coding-needs-basic-programming.md",
+          "verdict_status": "agnostic"
+        }
+      ]
+    },
+    {
+      "conversation_id": "efcc2cfa-1a5a-4ae3-8bd0-0980ab60e0fb",
+      "seat_roles": [
+        "prosecutor"
+      ],
+      "exact_host_models": [
+        "gemini-4-carbon-high"
+      ],
+      "model_tier": "pro",
+      "model_label": "gemini-4-carbon-high (pro)",
+      "planner_turns": 5,
+      "jsonl_events": 20,
+      "input_tokens": 147052,
+      "cache_read_tokens": 398883,
+      "output_tokens": 48048,
+      "total_tokens": 593983,
+      "first_step_utc": "2026-12-30T03:52:34Z",
+      "last_step_utc": "2026-12-30T04:00:09Z",
+      "zip_archive": "debates/traces/session-traces.zip",
+      "zip_entry": "prosecutor--efcc2cfa-1a5a-4ae3-8bd0-0980ab60e0fb.transcript.jsonl",
+      "trace_uri": "debates/traces/session-traces.zip#prosecutor--efcc2cfa-1a5a-4ae3-8bd0-0980ab60e0fb.transcript.jsonl",
+      "archived_jsonl_bytes": 52785,
+      "archived_jsonl_sha256": "3d56ef9df8c70ef7d7ceb328b98bde96da3750b0962570e171ae143ac3af3b9e",
+      "adjudicated_cards": [
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/agent-context-belongs-in-files-not-prompts",
+          "debate_receipt": "debates/agent-context-belongs-in-files-not-prompts.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/agent-definition-should-separate-from-execution--agnostic",
+          "debate_receipt": "debates/agent-definition-should-separate-from-execution--agnostic.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/agent-definition-should-separate-from-execution",
+          "debate_receipt": "debates/agent-definition-should-separate-from-execution.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/agent-evals-must-inspect-diffs-not-prose",
+          "debate_receipt": "debates/agent-evals-must-inspect-diffs-not-prose.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/agentic-workflows-are-accessible-to-non-engineers--agnostic",
+          "debate_receipt": "debates/agentic-workflows-are-accessible-to-non-engineers--agnostic.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/agentic-workflows-are-accessible-to-non-engineers",
+          "debate_receipt": "debates/agentic-workflows-are-accessible-to-non-engineers.md",
+          "verdict_status": "conditional"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/ai-coding-gains-are-pocketed",
+          "debate_receipt": "debates/ai-coding-gains-are-pocketed.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/ai-content-needs-human-checking--refuted",
+          "debate_receipt": "debates/ai-content-needs-human-checking--refuted.md",
+          "verdict_status": "refuted"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/ai-content-needs-human-checking",
+          "debate_receipt": "debates/ai-content-needs-human-checking.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/ai-first-narrative-trust-cost",
+          "debate_receipt": "debates/ai-first-narrative-trust-cost.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/ai-first-role-redefinition",
+          "debate_receipt": "debates/ai-first-role-redefinition.md",
+          "verdict_status": "agnostic"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/capture-post-approval-diff",
+          "debate_receipt": "debates/capture-post-approval-diff.md",
+          "verdict_status": "guard"
+        },
+        {
+          "seat": "prosecutor",
+          "target_card": "conclusion/character-memory-is-extracted-facts-list",
+          "debate_receipt": "debates/character-memory-is-extracted-facts-list.md",
+          "verdict_status": "conditional"
+        }
+      ]
+    }
+  ]
+}
